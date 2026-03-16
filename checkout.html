@@ -10,10 +10,10 @@
     <h2>Checkout</h2>
 </header>
 
-<section>
-    <h3>Shipping Information</h3>
+<section class="checkout-container">
     <form>
         <fieldset>
+            <legend>Shipping Information</legend>
             <label for="name">Full Name:</label><br>
             <input type="text" id="name" required><br><br>
 
@@ -24,6 +24,14 @@
             <input type="text" id="zip" required><br><br>
         </fieldset>
     </form>
+
+    <aside>
+        <h3>Order Summary</h3>
+        <p>Subtotal: <span class="price">300</span></p>
+        <p>Shipping: <span class="price">20</span></p>
+        <p>Total: <span class="price">320</span></p>
+        <button>Place Order</button>
+    </aside>
 </section>
 
 <section>
@@ -31,19 +39,10 @@
     <form>
         <input type="radio" name="payment" id="credit" required>
         <label for="credit">Credit Card</label><br>
-
         <input type="radio" name="payment" id="paypal" required>
         <label for="paypal">PayPal</label><br>
     </form>
 </section>
-
-<aside>
-    <h3>Order Summary</h3>
-    <p>Subtotal: <span class="price">300</span></p>
-    <p>Shipping: <span class="price">20</span></p>
-    <p>Total: <span class="price">320</span></p>
-    <button>Place Order</button>
-</aside>
 
 </body>
 </html>
