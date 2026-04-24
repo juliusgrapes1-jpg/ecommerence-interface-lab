@@ -1,34 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Account</title>
+    <title>Account</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h2>Welcome, JULIUS</h2>
-    <nav>
-        <ul class="order-history">
-            <li><a href="#">History</a></li>
-            <li><a href="#">Profile Settings</a></li>
-            <li><a href="#">Wishlist</a></li>
-        </ul>
-    </nav>
+    <h2>Welcome, <span class="user-name"></span></h2>
 </header>
 
-<section>
-    <h3>Previous Purchases</h3>
-    <ul class="order-history">
-        <li>
-            <details>
-                <summary>Order 1</summary>
-                <p>Date: Feb 14, 2026</p>
-                <p>Total: <span class="price">320</span></p>
-            </details>
-        </li>
-    </ul>
-</section>
+<ul class="order-history-list"></ul>
 
+<script src="script.js"></script>
 </body>
 </html>

@@ -10,39 +10,20 @@
     <h2>Checkout</h2>
 </header>
 
-<section class="checkout-container">
-    <form>
-        <fieldset>
-            <legend>Shipping Information</legend>
-            <label for="name">Full Name:</label><br>
-            <input type="text" id="name" required><br><br>
+<form id="checkoutForm">
 
-            <label for="street">Street Address:</label><br>
-            <input type="text" id="street" required><br><br>
+    <input type="text" id="name" placeholder="Full Name"><br><br>
+    <input type="text" id="street" placeholder="Street Address"><br><br>
+    <input type="text" id="zip" placeholder="Zip Code"><br><br>
 
-            <label for="zip">Zip Code:</label><br>
-            <input type="text" id="zip" required><br><br>
-        </fieldset>
-    </form>
+    <input type="radio" name="pay"> Card
+    <input type="radio" name="pay"> PayPal
 
-    <aside>
-        <h3>Order Summary</h3>
-        <p>Subtotal: <span class="price">300</span></p>
-        <p>Shipping: <span class="price">20</span></p>
-        <p>Total: <span class="price">320</span></p>
-        <button>Place Order</button>
-    </aside>
-</section>
+    <br><br>
+    <button type="submit">Place Order</button>
 
-<section>
-    <h3>Payment Method</h3>
-    <form>
-        <input type="radio" name="payment" id="credit" required>
-        <label for="credit">Credit Card</label><br>
-        <input type="radio" name="payment" id="paypal" required>
-        <label for="paypal">PayPal</label><br>
-    </form>
-</section>
+</form>
 
+<script src="script.js"></script>
 </body>
 </html>
